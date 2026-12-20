@@ -1,0 +1,37 @@
+{
+  "files": {
+    "model_index.json": "b3d478fb7d5fcb432d377cae77fd125b876eb4cbc9834c86e6fb8f5d2613af68",
+    "text_encoder/config.json": "d2dd0c60d01b9e195d9447c52da61c7302d28828524914c044d9c6e1b81d0427",
+    "text_encoder/model.safetensors.index.json": "06c952c569285870b811989b794b9766493e280fb77fbcb957fc4e5fcf25403a",
+    "transformer/config.json": "67ceb1d7752942ee984405c26c1187ff58c073b698839ea0ca289e34b8dc61a9",
+    "transformer/model.safetensors.index.json": "067f163d406bc30980a618e87318c2de1dc4bfa6fcbc26c420988c77074467fb",
+    "vae/config.json": "7fcc21bec549804ff0a04d8246e7f90e679d4f8d4b0a27a252bbd18c30e3e4bb",
+    "pdd_fused_heads.safetensors": "c07093a098e3bef4d43cd29c33e239a0c45424c5ff40dfcc864df00b8d664738"
+  },
+  "shards": {
+    "transformer": 66279087736,
+    "text_encoder": 66714912872,
+    "vae": 2336964672
+  },
+  "runtime": {
+    "torch": "2.10.0+cpu",
+    "torch-npu": "2.10.0.post7",
+    "vllm-ascend": "0.34.0rc1",
+    "diffusers": "0.42.1",
+    "transformers": "5.19.0",
+    "mindiesd": "3.3.4",
+    "pillow": "13.0.0",
+    "triton-ascend": "3.6.0.post2",
+    "numpy": "2.5.4",
+    "pytest": "8.4.2",
+    "pytest-mock": "3.17.0",
+    "vllm": "0.34.0 (Python sources from PyPI sdist)",
+    "python": "3.12.16",
+    "CANN": "9.2.1",
+    "driver": "25.5.5",
+    "devices": [
+      "Ascend910_9362",
+      "Ascend910_9362"
+    ]
+  }
+}

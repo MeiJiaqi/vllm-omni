@@ -1,0 +1,105 @@
+{
+  "mean": 0.3711224526166916,
+  "cases": [
+    {
+      "id": "local-anime",
+      "score": 0.39456599950790405,
+      "tokens_with_special": 38,
+      "truncated": false,
+      "seed": 820143,
+      "full_http_seconds": null,
+      "image_cosine_to_reference": 0.9999999403953552
+    },
+    {
+      "id": "local-concept",
+      "score": 0.38136357069015503,
+      "tokens_with_special": 43,
+      "truncated": false,
+      "seed": 820144,
+      "full_http_seconds": null,
+      "image_cosine_to_reference": 1.000000238418579
+    },
+    {
+      "id": "local-painting",
+      "score": 0.3598664104938507,
+      "tokens_with_special": 36,
+      "truncated": false,
+      "seed": 820145,
+      "full_http_seconds": null,
+      "image_cosine_to_reference": 0.9999999403953552
+    },
+    {
+      "id": "local-photo",
+      "score": 0.3805634677410126,
+      "tokens_with_special": 38,
+      "truncated": false,
+      "seed": 820146,
+      "full_http_seconds": null,
+      "image_cosine_to_reference": 0.9999999403953552
+    },
+    {
+      "id": "local-landscape",
+      "score": 0.3305600881576538,
+      "tokens_with_special": 35,
+      "truncated": false,
+      "seed": 820147,
+      "full_http_seconds": null,
+      "image_cosine_to_reference": 1.0000001192092896
+    },
+    {
+      "id": "local-still-life",
+      "score": 0.37711942195892334,
+      "tokens_with_special": 40,
+      "truncated": false,
+      "seed": 820148,
+      "full_http_seconds": null,
+      "image_cosine_to_reference": 1.0
+    },
+    {
+      "id": "local-animals",
+      "score": 0.3575045168399811,
+      "tokens_with_special": 38,
+      "truncated": false,
+      "seed": 820149,
+      "full_http_seconds": null,
+      "image_cosine_to_reference": 0.9999999403953552
+    },
+    {
+      "id": "local-architecture",
+      "score": 0.37921780347824097,
+      "tokens_with_special": 34,
+      "truncated": false,
+      "seed": 820150,
+      "full_http_seconds": null,
+      "image_cosine_to_reference": 1.0
+    },
+    {
+      "id": "local-illustration",
+      "score": 0.3829383850097656,
+      "tokens_with_special": 36,
+      "truncated": false,
+      "seed": 820151,
+      "full_http_seconds": null,
+      "image_cosine_to_reference": 0.9999999403953552
+    },
+    {
+      "id": "local-objects",
+      "score": 0.3675248622894287,
+      "tokens_with_special": 36,
+      "truncated": false,
+      "seed": 820152,
+      "full_http_seconds": null,
+      "image_cosine_to_reference": 0.9999999403953552
+    }
+  ],
+  "model": "ViT-B/32",
+  "weight_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "torch": "2.15.0",
+  "pillow": "13.0.0",
+  "official_evaluation": false,
+  "metric": "cosine (FP32, no prompt prefix, no clamp or multiplier)",
+  "prompts_sha256": "833d60f7ea38a39d984b62d02b687c9bdc3047c65aea5fe41d1fb91e736c9d79",
+  "requests_sha256": "c4c32565997b1266e3e459452da91c51dc9a3eeffb78f6b17f83992ff67945f8",
+  "image_reference": "A",
+  "mean_image_cosine_to_reference": 1.0
+}

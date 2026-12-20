@@ -1,0 +1,40 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3-Image",
+  "upstream": "vllm-project/vllm-omni",
+  "base": "b839226cdc4ac480124551552978cebe446741f1",
+  "base_tree": "5a965af946547b4173fdfe199daaf8420fec0753",
+  "candidate": "b8a35e5a99857b5203dbd84132b1d68c8569cbf2",
+  "candidate_tree": "e9cad7c4c4efa805f3058934e41d0788fa056ea5",
+  "diff_sha256": "ea439ca26e9a9b93d4b785ec11ed540ad8c46b9d6f1b2b218a112cfca1c13898",
+  "production_python_files_per_tree": 2793,
+  "manifest_recipe": "SHA-256 over sorted vllm_omni/**/*.py paths including direct children. Each path is encoded as UTF-8 followed by a NUL byte then the 32-byte SHA-256 of the file.",
+  "base_python_sha256": "34c4b20cc723ae9283fcc86b238e092a40110f0fd5da5f46f1eb99b817824d56",
+  "candidate_python_sha256": "8abc700a6ddfae8fb8d30618cf43e0724c142dc03f1a01e35c331faf0f0d3316",
+  "arms": {
+    "A": "candidate opt-out",
+    "B": "candidate opt-in, paired and fresh process controls",
+    "C": "unmodified upstream (baseline resident and cached default controls)"
+  },
+  "projection_cache": "off for A, B and baseline/C. Default for cached/C",
+  "adaln_offload": "off for A, B and baseline/C. Default for cached/C",
+  "concurrency": 1,
+  "tensor_parallelism": 2,
+  "steps": 6,
+  "worker_model": "DiffusionWorker",
+  "timing": "Loopback POST through full Base64 HTTP response",
+  "input": "text-to-image",
+  "schedule": [
+    "test4/4096",
+    "test4/2048",
+    "reverse/2048",
+    "reverse/4096",
+    "baseline/2048",
+    "baseline/4096",
+    "cached/2048",
+    "fresh/2048"
+  ],
+  "prompts_per_round": 10,
+  "warmups_per_arm_and_resolution_each_round": 1,
+  "components": "BF16 resident DiT with FP32 time embedder, rank-local text encoder layer offload, native VAE",
+  "failed_run": "cached/2048 failed in warmup, no timed outputs"
+}
